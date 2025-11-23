@@ -1,0 +1,170 @@
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #f0f0f0;
+  padding: 12px 0;
+}
+
+.navbar-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  gap: 40px;
+}
+
+/* Logo Styles */
+.navbar-logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.1;
+}
+
+.logo-food {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.logo-delivery {
+  font-size: 18px;
+  font-weight: 700;
+  color: #6c5ce7;
+}
+
+/* Search Bar Styles */
+.navbar-search {
+  position: relative;
+  flex: 0 0 auto;
+}
+
+.search-input {
+  width: 220px;
+  padding: 10px 16px;
+  padding-right: 40px;
+  border: none;
+  border-radius: 25px;
+  background-color: #f5f7fa;
+  font-size: 14px;
+  color: #333;
+  outline: none;
+  transition: background-color 0.2s ease;
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+}
+
+.search-input:focus {
+  background-color: #eef1f5;
+}
+
+.search-icon {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #9ca3af;
+  pointer-events: none;
+}
+
+/* Navigation Links */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-left: auto;
+}
+
+.nav-link {
+  font-size: 15px;
+  font-weight: 500;
+  color: #1a1a2e;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  color: #6c5ce7;
+}
+
+/* Cart Icon Styles */
+.navbar-cart {
+  margin-left: 16px;
+}
+
+.cart-icon-wrapper {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #e8e4ff 0%, #d4cfff 100%);
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.cart-icon-wrapper:hover {
+  transform: scale(1.05);
+}
+
+.cart-icon {
+  color: #6c5ce7;
+}
+
+.cart-badge {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  width: 20px;
+  height: 20px;
+  background: linear-gradient(135deg, #6c5ce7 0%, #5a4ed1 100%);
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #ffffff;
+}
+
+/* User Avatar Styles */
+.navbar-avatar {
+  margin-left: 8px;
+}
+
+.navbar-avatar .avatar-image {
+  width: 32px !important;
+  height: 32px !important;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+  border: 2px solid transparent;
+}
+
+.avatar-image:hover {
+  transform: scale(1.05);
+  border-color: #6c5ce7;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+  .navbar-container {
+    padding: 0 20px;
+    gap: 20px;
+  }
+
+  .navbar-links {
+    display: none;
+  }
+
+  .search-input {
+    width: 160px;
+  }
+}
