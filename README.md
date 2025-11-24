@@ -99,4 +99,4 @@ This application is deployed on Netlify. To deploy your own version:
 
 ---
 
-Made with ❤️ and React
+Made with React
