@@ -1,16 +1,102 @@
-# React + Vite
+# 🍕 Food Delivery Web Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern, responsive food delivery web application built with React and Vite.
 
-Currently, two official plugins are available:
+[![Netlify Status](https://api.netlify.com/api/v1/badges/your-site-id/deploy-status)](https://app.netlify.com/sites/food-delivery-sample/deploys)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Live Demo
 
-## React Compiler
+[View Live Application](https://food-delivery-sample.netlify.app)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+- 🏠 **Home Page** - Browse available food items and restaurants
+- 🔐 **User Authentication** - Secure login system
+- ⚙️ **Settings** - Customize your user preferences
+- 📱 **Responsive Design** - Works seamlessly on desktop and mobile devices
+- 🎨 **Modern UI** - Clean and intuitive user interface
+- ⚡ **Fast Performance** - Built with Vite for optimal speed
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tech Stack
+
+- **Frontend Framework:** React 18
+- **Build Tool:** Vite
+- **Styling:** CSS3
+- **Deployment:** Netlify
+
+## 📁 Project Structure
+
+```
+food-delivery-web/
+├── src/
+│   ├── assets/          # Images, icons, and static files
+│   ├── components/      # Reusable React components
+│   │   └── navbar/      # Navigation bar component
+│   ├── pages/           # Page components
+│   │   ├── home/        # Home page
+│   │   ├── login/       # Login page
+│   │   └── settings/    # Settings page
+│   ├── App.jsx          # Main App component
+│   ├── App.css          # Global styles
+│   ├── main.jsx         # Application entry point
+│   └── index.css        # Base styles
+├── public/              # Public assets
+├── package.json         # Project dependencies
+└── vite.config.js       # Vite configuration
+```
+
+## 🚦 Getting Started
+
+### Prerequisites
+
+- Node.js (v14 or higher)
+- npm or yarn
+
+### Installation
+
+1. Clone the repository
+```bash
+git clone https://github.com/yourusername/food-delivery-web.git
+cd food-delivery-web
+```
+
+2. Install dependencies
+```bash
+npm install
+```
+
+3. Start the development server
+```bash
+npm run dev
+```
+
+4. Open your browser and visit `http://localhost:5173`
+
+## 📜 Available Scripts
+
+- `npm run dev` - Start development server
+- `npm run build` - Build for production
+- `npm run preview` - Preview production build
+- `npm run lint` - Run ESLint
+
+## 🔧 Configuration
+
+This project uses Vite with the following plugins:
+
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) - Uses Babel for Fast Refresh
+- ESLint - Code linting and formatting
+
+## 🌐 Deployment
+
+This application is deployed on Netlify. To deploy your own version:
+
+1. Push your code to GitHub
+2. Connect your repository to Netlify
+3. Configure build settings:
+   - Build command: `npm run build`
+   - Publish directory: `dist`
+4. Deploy!
+
+---
+
+Made with ❤️ and React
