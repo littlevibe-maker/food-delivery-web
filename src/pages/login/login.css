@@ -12,6 +12,7 @@ body {
   display: flex;
   height: 100vh;
   overflow: hidden;
+  width: 100%;
 }
 
 /* LEFT SECTION */
@@ -33,6 +34,7 @@ body {
   margin-bottom: 60px;
   line-height: 1.2;
   display: block;
+  text-align: left;
 }
 
 .logo-food {
@@ -52,15 +54,17 @@ body {
 .login-title {
   font-size: 40px;
   font-weight: 600;
-  color: #1a1a1a;
+  color: #272424;
   margin-bottom: 12px;
+  text-align: left;
 }
 
 .login-subtitle {
   font-size: 14px;
-  color: #6b7280;
+  color: #3c3e42;
   line-height: 1.6;
   margin-bottom: 40px;
+  text-align: left;
 }
 
 .input-group {
@@ -71,18 +75,21 @@ body {
   display: block;
   font-size: 14px;
   font-weight: 500;
-  color: #1a1a1a;
+  color: #232222;
   margin-bottom: 8px;
+  text-align: left;
 }
 
 .input-group input {
   width: 100%;
   padding: 14px 16px;
   font-size: 15px;
-  border: 1px solid #e5e7eb;
+  border: 1px solid #cccdcf;
   border-radius: 8px;
   outline: none;
   transition: border-color 0.2s;
+  background-color: white;
+  color: #1a1a1a;
 }
 
 .input-group input:focus {
@@ -90,7 +97,23 @@ body {
 }
 
 .input-group input::placeholder {
+  color: #eceef0;
+  opacity: 1;
+}
+
+.input-group input::-webkit-input-placeholder {
   color: #9ca3af;
+  opacity: 1;
+}
+
+.input-group input::-moz-placeholder {
+  color: #dfe4eb;
+  opacity: 1;
+}
+
+.input-group input:-ms-input-placeholder {
+  color: #9ca3af;
+  opacity: 1;
 }
 
 .password-wrapper {
@@ -132,7 +155,7 @@ body {
 
 .checkbox-wrapper label {
   font-size: 14px;
-  color: #4b5563;
+  color: #637c89;
   cursor: pointer;
 }
 
@@ -193,6 +216,7 @@ body {
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   position: relative;
   overflow: hidden;
+  display: flex;
 }
 
 .slider-container {
@@ -494,7 +518,7 @@ body {
   background: white;
 }
 
-/* Mobile Responsive */
+/* Tablet Responsive */
 @media (max-width: 1024px) {
   .left-section {
     flex: 0 0 45%;
@@ -509,19 +533,21 @@ body {
   }
 }
 
+/* Mobile Responsive */
 @media (max-width: 768px) {
   .page-container {
     flex-direction: column;
   }
 
   .left-section {
-    flex: 1;
+    flex: 1 1 100%;
     padding: 20px;
     width: 100%;
+    max-width: 100%;
   }
 
   .right-section {
-    display: none;
+    display: none !important;
   }
 
   .logo {
@@ -540,6 +566,14 @@ body {
   }
 }
 
+/* Ensure right section shows on larger screens */
+@media (min-width: 769px) {
+  .right-section {
+    display: flex !important;
+  }
+}
+
+/* Small Mobile Responsive */
 @media (max-width: 480px) {
   .left-section {
     padding: 16px;
@@ -555,7 +589,7 @@ body {
 
   .logo-food,
   .logo-delivery {
-    font-size: 32px;
+    font-size: 24px;
   }
 
   .login-title {

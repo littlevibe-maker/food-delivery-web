@@ -5,10 +5,10 @@ import './settings.css';
 const Settings = () => {
   const [activeTab, setActiveTab] = useState('account');
   const [formData, setFormData] = useState({
-    firstName: 'Jane',
-    lastName: 'Robertson',
-    email: 'jane.robertson@example.com',
-    phone: '(217) 555-0113'
+    firstName: 'Siva',
+    lastName: 'Sundar G',
+    email: 'sivasundar5944@gmail.com',
+    phone: '(+91) 9876543210'
   });
   const [notifications, setNotifications] = useState({
     newDeals: true,

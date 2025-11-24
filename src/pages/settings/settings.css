@@ -185,6 +185,7 @@
   border-radius: 10px;
   font-size: 15px;
   color: #1a1a2e;
+  background-color: #fff;
   transition: border-color 0.2s ease;
   box-sizing: border-box;
 }
@@ -192,6 +193,34 @@
 .form-input:focus {
   outline: none;
   border-color: #4f46e5;
+}
+
+/* Placeholder styling */
+.form-input::placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
+
+.form-input::-webkit-input-placeholder {
+  color: #9ca3af;
+}
+
+.form-input::-moz-placeholder {
+  color: #9ca3af;
+  opacity: 1;
+}
+
+.form-input:-ms-input-placeholder {
+  color: #9ca3af;
+}
+
+.form-input::-ms-input-placeholder {
+  color: #9ca3af;
+}
+
+.form-input:-moz-placeholder {
+  color: #9ca3af;
+  opacity: 1;
 }
 
 .notifications-section {

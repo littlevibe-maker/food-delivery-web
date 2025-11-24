@@ -12,79 +12,127 @@ const LoginPage = () => {
   const navigate = useNavigate();
 
   const slides = [
-    {
-      title: "Leave reviews for all meals",
-      description: "Lorem ipsum dolor sit amet, magnis scelerisque faucibus elit. Cum id arcu pretiosus molestiae, efimod assentior eum ne, et omnis adipismi mei.",
-      rating: 4.2,
-      totalReviews: 3,
-      reviews: [
-        {
-          name: "Savannah Nguyen",
-          date: "13 days ago",
-          rating: 5,
-          text: "Lorem ipsum dolor sit amet, adipsuc nulla definedas nisi ad. Id doining sparum delicata evil.",
-          likes: 14,
-          comments: 4
-        },
-      ],
-      foodItems: [
-        {
-          name: "Roll set",
-          description: "Ea his nonibus eleifend, malis lucicat consertudi et, loem feorum ignota volitsunt.",
-          price: 22.56,
-          image: "🍱"
-        },
-      ]
-    },
-    {
-      title: "Fresh ingredients daily",
-      description: "We source the finest ingredients to ensure every meal is perfect. Quality is our top priority.",
-      rating: 4.8,
-      totalReviews: 5,
-      reviews: [
-        {
-          name: "Emma Wilson",
-          date: "5 days ago",
-          rating: 5,
-          text: "Amazing quality and taste! The ingredients are always fresh and the delivery is super fast.",
-          likes: 22,
-          comments: 7
-        }
-      ],
-      foodItems: [
-        {
-          name: "Sushi Platter",
-          description: "Premium selection of fresh sushi with wasabi and ginger.",
-          price: 34.99,
-          image: "🍱"
-        }
-      ]
-    },
-    {
-      title: "Fast delivery guaranteed",
-      description: "Your food arrives hot and fresh. We guarantee delivery within 30 minutes or it's free!",
-      rating: 4.5,
-      totalReviews: 4,
-      reviews: [
-        {
-          name: "Michael Brown",
-          date: "2 days ago",
-          rating: 5,
-          text: "Super fast delivery! The food arrived hot and perfectly packaged. Highly recommend!",
-          likes: 18,
-          comments: 5
-        }
-      ],
-      foodItems: [
-        {
-          name: "Ramen Bowl",
-          description: "Traditional Japanese ramen with rich broth and toppings.",
-          price: 18.50,
-          image: "🍜"
-        }
-      ]
-    }
-  ];
+  {
+    title: "Leave reviews for all meals",
+    description: "Share your dining experience with others. Your feedback helps us improve and helps fellow food lovers make better choices.",
+    rating: 4.2,
+    totalReviews: 3,
+    reviews: [
+      {
+        name: "Sarah Johnson",
+        date: "2 weeks ago",
+        rating: 5,
+        text: "The food was absolutely delicious! Fresh ingredients and perfect seasoning. Will definitely order again soon.",
+        likes: 14,
+        comments: 4
+      },
+    ],
+    foodItems: [
+      {
+        name: "Sushi Roll Set",
+        description: "Fresh salmon and avocado rolls served with soy sauce and wasabi. Perfect for sharing.",
+        price: 22.56,
+        image: "🍱"
+      },
+    ]
+  },
+  {
+    title: "Fresh ingredients daily",
+    description: "We source the finest ingredients to ensure every meal is perfect. Quality is our top priority.",
+    rating: 4.8,
+    totalReviews: 5,
+    reviews: [
+      {
+        name: "Emily Wilson",
+        date: "5 days ago",
+        rating: 5,
+        text: "Amazing quality and taste! The ingredients are always fresh and the delivery is super fast.",
+        likes: 22,
+        comments: 7
+      }
+    ],
+    foodItems: [
+      {
+        name: "Premium Sushi Platter",
+        description: "Premium selection of fresh sushi with tuna, salmon, and vegetable rolls. Served with wasabi and ginger.",
+        price: 34.99,
+        image: "🍱"
+      }
+    ]
+  },
+  {
+    title: "Fast delivery guaranteed",
+    description: "Your food arrives hot and fresh. We guarantee delivery within 30 minutes or it's free!",
+    rating: 4.5,
+    totalReviews: 4,
+    reviews: [
+      {
+        name: "Michael Brown",
+        date: "2 days ago",
+        rating: 5,
+        text: "Super fast delivery! The food arrived hot and perfectly packaged. Highly recommend!",
+        likes: 18,
+        comments: 5
+      }
+    ],
+    foodItems: [
+      {
+        name: "Traditional Ramen Bowl",
+        description: "Hearty Japanese ramen with rich pork broth, soft-boiled egg, and fresh vegetables.",
+        price: 18.50,
+        image: "🍜"
+      }
+    ]
+  },
+  {
+    title: "Wide variety of cuisines",
+    description: "From local favorites to international dishes, we have something for every taste and craving.",
+    rating: 4.6,
+    totalReviews: 6,
+    reviews: [
+      {
+        name: "David Chen",
+        date: "1 week ago",
+        rating: 4,
+        text: "Great selection of restaurants. Found my new favorite Thai place through this app!",
+        likes: 12,
+        comments: 3
+      }
+    ],
+    foodItems: [
+      {
+        name: "Pad Thai",
+        description: "Classic Thai stir-fried noodles with shrimp, tofu, peanuts, and fresh lime.",
+        price: 16.75,
+        image: "🍝"
+      }
+    ]
+  },
+  {
+    title: "Easy online ordering",
+    description: "Order your favorite meals in just a few taps. Track your delivery in real-time from restaurant to doorstep.",
+    rating: 4.7,
+    totalReviews: 8,
+    reviews: [
+      {
+        name: "Jessica Martinez",
+        date: "3 days ago",
+        rating: 5,
+        text: "So convenient! The app is easy to use and my order arrived faster than expected.",
+        likes: 25,
+        comments: 6
+      }
+    ],
+    foodItems: [
+      {
+        name: "Burger Combo",
+        description: "Juicy beef burger with cheese, lettuce, and special sauce. Comes with fries and drink.",
+        price: 15.99,
+        image: "🍔"
+      }
+    ]
+  }
+];
 
   const handleSubmit = (e) => {
     e.preventDefault();
@@ -127,7 +175,7 @@ const LoginPage = () => {
       <div className="left-section">
         <div className="login-box">
           <div className="logo">
-            <span className="logo-food">Food</span>
+            <span className="logo-food">Food</span><br />
             <span className="logo-delivery">delivery</span>
           </div>
 
