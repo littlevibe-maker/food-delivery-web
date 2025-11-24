@@ -2,8 +2,6 @@
 
 A modern, responsive food delivery web application built with React and Vite.
 
-[![Netlify Status](https://api.netlify.com/api/v1/badges/your-site-id/deploy-status)](https://app.netlify.com/sites/food-delivery-sample/deploys)
-
 ## 🚀 Live Demo
 
 [View Live Application](https://food-delivery-sample.netlify.app)
